@@ -26,6 +26,19 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        if (words == null || words.indexOf("") == -1) {
+            return "";
+        }
+        String st = "";
+        words = words.trim(); // Removes leading/trailing spaces
+
+        while (words.indexOf(" ") != -1) {
+            int i = words.indexOf(" ");
+            st = st + words.charAt(0);
+            words = words.substring(i + 1).trim(); // Handles multiple spaces between words
+        }
+        st = st + words.charAt(0);
+
+        return st;
     }
 }

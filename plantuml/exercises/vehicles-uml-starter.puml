@@ -25,5 +25,20 @@ interface Chargeable {
 ' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
 '       (with their fields and methods), then add the arrows between all four
 '       types.
+abstract class Vehicle {
+
+}
+
+class Car {
+
+}
+
+class ElectricCar {
+
+}
+
+Vehicle    <|-- Car
+Vehicle    <|-- ElectricCar
+Chargeable <|.. ElectricCar
 
 @enduml

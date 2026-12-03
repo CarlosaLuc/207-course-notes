@@ -26,15 +26,21 @@ interface Chargeable {
 '       (with their fields and methods), then add the arrows between all four
 '       types.
 abstract class Vehicle {
-
+  # make : String
+  + Vehicle(): void
+  + maxSpeed() : int
 }
 
 class Car {
-
+  + Car() : void
+  + maxSpeed() : int
 }
 
 class ElectricCar {
-
+  - batteryLevel: int
+  + ElectricCar() : void
+  + maxSpeed() : int
+  + charge() : void
 }
 
 Vehicle    <|-- Car
